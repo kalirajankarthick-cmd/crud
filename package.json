@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/kalirajankarthick-cmd/ques.git",
+  "homepage": "https://github.com/kalirajankarthick-cmd/crud.git",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

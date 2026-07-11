@@ -12,3 +12,71 @@ border-radius: 10px;
   align-items: center;
   justify-content: center;
 }
+/* Table Container */
+/* Reset - remove universal background override */
+
+/* Table Styling */
+table {
+  width: 100%;
+  max-width: 800px;
+  margin: 20px auto;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid white;
+  background: #1a1a2e;
+}
+
+/* Table Header */
+thead {
+  background: #1a1a2e;
+}
+
+thead th {
+  border: 2px solid white;
+  padding: 15px 20px;
+  color: white;
+  text-align: left;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* Table Body Rows */
+tbody tr {
+  background: #1a1a2e;
+  border: 2px solid white;
+}
+
+tbody td {
+  border: 2px solid white;
+  padding: 12px 20px;
+  color: white;
+  background: #1a1a2e;
+}
+
+/* Hover effect */
+tbody tr:hover {
+  background: #2a2a4e;
+}
+
+tbody tr:hover td {
+  background: #2a2a4e;
+}
+
+/* Optional: Remove white background from body */
+body {
+  background-color: aliceblue;
+}
+input{
+  margin: 0 10% 0 10%;
+  padding : 10px;
+  border-radius: 5px;
+}
+
+button{
+  margin: 0 10% 0 10%;
+  padding : 10px;
+  border-radius: 5px;
+}

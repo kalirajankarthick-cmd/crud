@@ -1,152 +1,25 @@
 {
-  "metadata": {
-    "title": "JSON Questions and Answers",
-    "totalQuestions": 20,
-    "categories": ["Basics", "Data Types", "Syntax", "Nested Structures", "Error Detection", "Methods"],
-    "difficulty": "Beginner to Advanced",
-    "createdDate": "2026-07-09"
-  },
-  "questions": [
+  "products": [
     {
       "id": 1,
-      "category": "Basics",
-      "question": "What does JSON stand for?",
-      "answer": "JavaScript Object Notation"
+      "name": "Wireless Bluetooth Headphones",
+      "price": 79.99,
+      "category": "Electronics",
+      "inStock": true
     },
     {
       "id": 2,
-      "category": "Basics",
-      "question": "Is JSON a programming language?",
-      "answer": "No, it is a lightweight data-interchange format"
+      "name": "Smartphone 6.5-inch Display",
+      "price": 699.00,
+      "category": "Electronics",
+      "inStock": true
     },
     {
       "id": 3,
-      "category": "Data Types",
-      "question": "What data types are supported in JSON?",
-      "answer": "String, Number, Boolean, Null, Object, and Array"
-    },
-    {
-      "id": 4,
-      "category": "Data Types",
-      "question": "Does JSON support a Date data type?",
-      "answer": "No, dates are stored as strings"
-    },
-    {
-      "id": 5,
-      "category": "Syntax",
-      "question": "Can JSON keys be written without double quotes?",
-      "answer": "No, keys must be in double quotes"
-    },
-    {
-      "id": 6,
-      "category": "Syntax",
-      "question": "Can you use single quotes for strings in JSON?",
-      "answer": "No, only double quotes are allowed"
-    },
-    {
-      "id": 7,
-      "category": "Syntax",
-      "question": "Are trailing commas allowed in JSON?",
-      "answer": "No, trailing commas are not allowed"
-    },
-    {
-      "id": 8,
-      "category": "Syntax",
-      "question": "Can JSON keys be empty strings?",
-      "answer": "Yes, example: { \"\": \"empty key\" } is valid"
-    },
-    {
-      "id": 9,
-      "category": "Syntax",
-      "question": "Can you have duplicate keys in a JSON object?",
-      "answer": "Yes, it is valid JSON, but most parsers use the last occurrence"
-    },
-    {
-      "id": 10,
-      "category": "Syntax",
-      "question": "Can JSON include comments?",
-      "answer": "No, JSON does not support comments"
-    },
-    {
-      "id": 11,
-      "category": "Nested Structures",
-      "question": "How do you represent an empty object in JSON?",
-      "answer": "{}"
-    },
-    {
-      "id": 12,
-      "category": "Nested Structures",
-      "question": "How do you represent an empty array in JSON?",
-      "answer": "[]"
-    },
-    {
-      "id": 13,
-      "category": "Nested Structures",
-      "question": "Write a JSON object for a person with name, age, and address (street, city).",
-      "answer": {
-        "name": "John Doe",
-        "age": 30,
-        "address": {
-          "street": "123 Main Street",
-          "city": "New York"
-        }
-      }
-    },
-    {
-      "id": 14,
-      "category": "Nested Structures",
-      "question": "Write a JSON array containing three different data types.",
-      "answer": ["Hello", 42, true]
-    },
-    {
-      "id": 15,
-      "category": "Nested Structures",
-      "question": "Write a JSON object for a company with employees (array of objects).",
-      "answer": {
-        "company": "TechCorp",
-        "employees": [
-          {
-            "id": 1,
-            "name": "Alice",
-            "role": "Developer"
-          },
-          {
-            "id": 2,
-            "name": "Bob",
-            "role": "Designer"
-          }
-        ]
-      }
-    },
-    {
-      "id": 16,
-      "category": "Error Detection",
-      "question": "What is wrong with this JSON? { name: 'John', age: 25 }",
-      "answer": "Keys are not in double quotes and single quotes are used for strings"
-    },
-    {
-      "id": 17,
-      "category": "Error Detection",
-      "question": "What is wrong with this JSON? { \"price\": 1,000 }",
-      "answer": "Numbers cannot contain commas; it should be 1000"
-    },
-    {
-      "id": 18,
-      "category": "Methods",
-      "question": "How do you convert a JSON string to a JavaScript object?",
-      "answer": "Using JSON.parse()"
-    },
-    {
-      "id": 19,
-      "category": "Methods",
-      "question": "How do you convert a JavaScript object to a JSON string?",
-      "answer": "Using JSON.stringify()"
-    },
-    {
-      "id": 20,
-      "category": "General",
-      "question": "What is the MIME type for JSON?",
-      "answer": "application/json"
+      "name": "Stainless Steel Water Bottle",
+      "price": 24.99,
+      "category": "Home & Kitchen",
+      "inStock": false
     }
   ]
 }

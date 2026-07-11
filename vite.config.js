@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/ques/'    // ← Important! Must match your repo name
+  base: '/crud/'    // ← Important! Must match your repo name
 })
